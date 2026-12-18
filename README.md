@@ -1,4 +1,4 @@
-# Kosárlabda-mérkőzés elemzése gépi látással
+# Kosárlabda-mérkőzések gépi látáson alapuló elemzése
 
 ## Összefoglaló
 
@@ -8,4 +8,4 @@ A kidolgozott rendszerem több részfeladat megvalósítását kombinálja annak
 
 Az első menetben kinyerem a képről a hasznos információkat, illetve online követést alkalmazok. Ezt a második menetben a teljes felvétel ismeretében korrigálom. A követéseket biztosabban összetartozó darabokra bontom, majd a későbbi képkockák ismeretében új láncokká fűzöm össze. Az így kapott adatokból meghatározom a labdát birtokló játékost, illetve definiálom a dobás eseményét. Ezeknek az időbeli váltakozásából írja meg a szoftver a statisztikát: gólpassz, labdaszerzés, lepattanók, dobások. Kimenetként emellett egy feliratozott videót és egy dobástérképet készítek.
 
-A rendszert főként NBA-közvetítésekből kivágott felvételeken teszteltem, legnagyobb kihívást a mezszámok felismerése jelentette. Hazai bajnokságok felvételein is a pályafelismerésnél ütköztem nehézségekbe a kameraállás és a pályaminták különbözősége miatt. A legígéretesebb továbbfejlesztési lehetőségek a többkamerás elemzés és a modellek finomhangolása.
+A rendszert főként NBA-közvetítésekből kivágott felvételeken teszteltem, legnagyobb kihívást a mezszámok felismerése jelentette. Hazai bajnokságok felvételein a pályafelismerésnél ütköztem nehézségekbe a kameraállás és a pályaminták különbözősége miatt. A legígéretesebb továbbfejlesztési lehetőségek a többkamerás elemzés és a modellek finomhangolása.
