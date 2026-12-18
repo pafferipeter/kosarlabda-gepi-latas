@@ -1,1 +1,11 @@
-# kosarlabda-gepi-latas
+# Kosárlabda-mérkőzés elemzése gépi látással
+
+## Összefoglaló
+
+A kosárlabdában a mérkőzések statisztikáját ma is legtöbbször kézzel rögzítik. A profi bajnokságokban használt többkamerás követőrendszerek pedig a legtöbb klub számára túl drágák. Diplomamunkám célja egy olyan gépi látáson alapuló szoftver elkészítése volt, amely egyetlen kamera felvételéből automatikusan előállítja egy mérkőzés főbb statisztikai mutatóit.
+
+A kidolgozott rendszerem több részfeladat megvalósítását kombinálja annak érdekében, hogy a legpontosabban rekonstruálhassa az eseményeket. A részfeladatok megoldásához a neurális hálók mellett hagyományos képfeldolgozó eljárásokat, és tudatosan felépített logikát alkalmazok. A pálya elhelyezkedését egy kulcspont-kereső háló segítségével határozom meg, homográfiát számolva. A kamera mozgását optikai folyammal követem a találatok között. A labdát és a hálót egy külön modell detektálja, amit egy Kálmán-szűrő becslésével segítek. Az emberek sziluettjét és testtartását szegmentáló és pózbecslő modellekkel ismerem fel. A játékosokat és a játékvezetőket, a ruházatuk, elhelyezkedésük, és testtartásuk alapján sorolom be, a szerepeket a magyar módszer szerint rendelem a találatokhoz. A csapatszíneket az elemzett videóból mintát gyűjtve K-means klaszterezéssel határozom meg. A mezszámok leolvasásához egy szövegfelismerő hálót használok, aminek a szótárát a pályán lévő játékosok mezszámaira korlátozom.
+
+Az első menetben kinyerem a képről a hasznos információkat, illetve online követést alkalmazok. Ezt a második menetben a teljes felvétel ismeretében korrigálom. A követéseket biztosabban összetartozó darabokra bontom, majd a későbbi képkockák ismeretében új láncokká fűzöm össze. Az így kapott adatokból meghatározom a labdát birtokló játékost, illetve definiálom a dobás eseményét. Ezeknek az időbeli váltakozásából írja meg a szoftver a statisztikát: gólpassz, labdaszerzés, lepattanók, dobások. Kimenetként emellett egy feliratozott videót és egy dobástérképet készítek.
+
+A rendszert főként NBA-közvetítésekből kivágott felvételeken teszteltem, legnagyobb kihívást a mezszámok felismerése jelentette. Hazai bajnokságok felvételein is a pályafelismerésnél ütköztem nehézségekbe a kameraállás és a pályaminták különbözősége miatt. A legígéretesebb továbbfejlesztési lehetőségek a többkamerás elemzés és a modellek finomhangolása.

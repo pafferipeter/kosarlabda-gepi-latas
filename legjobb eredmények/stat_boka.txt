@@ -1,0 +1,26 @@
+============================================================
+  STATISZTIKA
+============================================================
+
+  Csapat T0
+  Játékos                PONT    DOBAS   TALALT       2P       3P GOLPASSZ    PASSZ  SZERZES   ELADAS    LEP_T    LEP_V  BIRT_MP
+  T0 #0*                    3        1        1        0        1        0        0        0        0        0        0      2.5
+  T0 #11                    0        0        0        0        0        1        1        1        0        0        0      5.8
+  ÖSSZESEN                  3        1        1        0        1        1        1        1        0        0        0      8.2
+
+  Csapat T1
+  Játékos                PONT    DOBAS   TALALT       2P       3P GOLPASSZ    PASSZ  SZERZES   ELADAS    LEP_T    LEP_V  BIRT_MP
+  T1 #11                    0        1        0        0        0        0        0        0        1        1        0      2.6
+  T1 #71*                   0        0        0        0        0        0        1        0        0        0        0      6.0
+  T1 (ID 17)                0        0        0        0        0        0        0        0        0        0        0      2.1
+  ÖSSZESEN                  0        1        0        0        0        0        1        0        1        1        0     10.6
+
+  Események:
+      7.33 mp (kocka   440)  passz: T1 #71* -> T1 #11
+      7.95 mp (kocka   477)  KIHAGYOTT DOBÁS: T1 #11  (2 pontos, 0.4 m)
+      8.78 mp (kocka   527)  TÁMADÓ LEPATTANÓ: T1 #11
+     11.37 mp (kocka   682)  LABDAELADÁS: T1 #11 (a labdát T0 #11 kapta meg)
+     11.38 mp (kocka   683)  LABDASZERZÉS: T0 #11 (tőle: T1 #11)
+     17.12 mp (kocka  1027)  passz: T0 #11 -> T0 #0*
+     17.12 mp (kocka  1027)  GÓLPASSZ: T0 #11 -> T0 #0* (a dobó 2.47 mp-ig tartotta)
+     21.05 mp (kocka  1263)  KOSÁR: T0 #0*  (3 pontos, 7.4 m)  gólpassz: T0 #11

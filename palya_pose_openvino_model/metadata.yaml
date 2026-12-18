@@ -1,0 +1,62 @@
+description: Ultralytics YOLO11s-pose model trained on /content/basketball-court-detection-2-22/data_colab.yaml
+author: Ultralytics
+date: "2026-11-27T11:49:02.454518+00:00"
+version: "8.4.220"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: pose
+head: Pose
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: court
+args:
+  data: null
+  batch: 1
+  fraction: 1.0
+  quantize: null
+  nms: null
+  dynamic: false
+channels: 3
+end2end: false
+kpt_shape:
+- 33
+- 3
+kpt_names:
+  0:
+  - "0"
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+  - "5"
+  - "6"
+  - "7"
+  - "8"
+  - "9"
+  - "10"
+  - "11"
+  - "12"
+  - "13"
+  - "14"
+  - "15"
+  - "16"
+  - "17"
+  - "18"
+  - "19"
+  - "20"
+  - "21"
+  - "22"
+  - "23"
+  - "24"
+  - "25"
+  - "26"
+  - "27"
+  - "28"
+  - "29"
+  - "30"
+  - "31"
+  - "32"
